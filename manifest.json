@@ -1,0 +1,10 @@
+{
+  "name": "FLEXO Recipe Manager",
+  "short_name": "FLEXO Manager",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#edf2f3",
+  "theme_color": "#103e43",
+  "description": "System do zarządzania recepturami farb fleksograficznych. Autor: Jakub S.",
+  "icons": []
+}
